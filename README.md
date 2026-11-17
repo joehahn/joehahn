@@ -29,6 +29,9 @@ machine learning, eight of them at Oracle, the last three in its AI Center of Ex
   forecasts from a single Claude agent and a fixed ML harness.
 - Oracle: [in-database RAG and NL2SQL](https://blogs.oracle.com/machinelearning/indatabase-retrieval-augmented-generation-rag-using-oracle-autonomous-database-select-ai);
   [fine-tune and deploy an open-source LLM on GPU](https://docs.oracle.com/en/learn/tune-llm-data-science/index.html).
+- **[epi_int_3d](https://github.com/joehahn/epi_int_3d)**: Claude Code carries a real astrophysics
+  research project from literature review to journal draft, with every equation checked symbolically,
+  every citation verified, and every hour and token logged (about $103 for the first month).
 
-The N-body and planetary-ring code further down this account comes from my astrophysics
+The older N-body and planetary-ring code further down this account comes from my astrophysics
 research: [30+ peer-reviewed papers](https://gemelli.spacescience.org/~hahnjm/pubs.html).
