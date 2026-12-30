@@ -16,7 +16,7 @@ machine learning, eight of them at Oracle, the last three in its AI Center of Ex
 
 ## Ask your own AI whether I fit
 
-Copy this into Claude, ChatGPT, Gemini, or whichever AI you use. It asks one question,
+Paste this into your AI, such as Claude or ChatGPT. It asks one question,
 then tells you where I fit and where I don't.
 
 ```text
