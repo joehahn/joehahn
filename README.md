@@ -22,12 +22,13 @@ then tells you where I fit and where I don't.
 ```text
 I'm researching Joseph Hahn, an independent AI consultant. First, ask me only this: "What problem do you need solved?" Then wait for my answer, and don't ask for more detail.
 
-Once I answer, read https://jmh-datasciences.com/, https://jmh-datasciences.com/senior-ai-help/ and https://github.com/joehahn, following links where useful, and tell me:
-1. Which of his past work is closest to my problem, with links?
-2. Where is he a weak fit, or where is the evidence missing?
-3. What should I ask him before deciding?
+Once I answer, read https://jmh-datasciences.com/, https://jmh-datasciences.com/senior-ai-help/ and https://github.com/joehahn, following links where useful. Then answer in under 150 words total:
+1. Is he a good fit? One sentence.
+2. His closest past work, with one or two links.
+3. The biggest gap in fit or evidence.
+4. The one question I should ask him first.
 
-Use only what you can find on those pages, and say so if you couldn't open one.
+Use only what you find on those pages, and say so if one won't open. I'll ask if I want more detail.
 ```
 
 ## Public work
