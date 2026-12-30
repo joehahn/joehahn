@@ -27,7 +27,7 @@ machine learning, eight of them at Oracle, the last three in its AI Center of Ex
   a simple formula ([write-up](https://joehahn.github.io/prospect-scanner/writeups/judge-vs-formula.html)).
 - **[demand-on-demand](https://github.com/joehahn/demand-on-demand)**: plain-English demand
   forecasts from a single Claude agent and a fixed ML harness.
-- Oracle: [in-database RAG and NL2SQL](https://blogs.oracle.com/machinelearning/indatabase-retrieval-augmented-generation-rag-using-oracle-autonomous-database-select-ai);
+- Oracle: [in-database RAG](https://jmh-datasciences.com/publications/);
   [fine-tune and deploy an open-source LLM on GPU](https://docs.oracle.com/en/learn/tune-llm-data-science/index.html).
 - **[epi_int_3d](https://github.com/joehahn/epi_int_3d)**: Claude Code carries a real astrophysics
   research project from literature review to journal draft, with every equation checked symbolically,
