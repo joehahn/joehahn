@@ -14,6 +14,22 @@ machine learning, eight of them at Oracle, the last three in its AI Center of Ex
   hour, for teams already doing AI with more work than hands, or a fresh pair of eyes
   on a build that has stalled.
 
+## Ask your own AI whether I fit
+
+Copy this into Claude, ChatGPT, Gemini, or whichever AI you use. It asks one question,
+then tells you where I fit and where I don't.
+
+```text
+I'm researching Joseph Hahn, an independent AI consultant. First, ask me only this: "What problem do you need solved?" Then wait for my answer, and don't ask for more detail.
+
+Once I answer, read https://jmh-datasciences.com/, https://jmh-datasciences.com/senior-ai-help/ and https://github.com/joehahn, following links where useful, and tell me:
+1. Which of his past work is closest to my problem, with links?
+2. Where is he a weak fit, or where is the evidence missing?
+3. What should I ask him before deciding?
+
+Use only what you can find on those pages, and say so if you couldn't open one.
+```
+
 ## Public work
 
 - **[geo-herd-rider](https://github.com/joehahn/geo-herd-rider)**: eight LLMs graded blind on
